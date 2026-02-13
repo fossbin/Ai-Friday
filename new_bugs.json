@@ -1,0 +1,103 @@
+[
+  {
+    "bug_id": "NEW-BUG-100",
+    "title": "Payment gateway timeout on checkout",
+    "description": "Users are experiencing a 504 Gateway Timeout when clicking 'Place Order'. This happens sporadically but is critical for conversion.",
+    "module_id": "PAYMENT",
+    "module_name": "Payment Processing",
+    "affected_dependencies": [
+      "API",
+      "DATABASE",
+      "QUEUE"
+    ],
+    "reporter": "user54@external.com",
+    "created_date": "2026-02-13T08:02:17.487081",
+    "environment": "Production",
+    "os": "Android",
+    "affected_users_count": 1747,
+    "user_feedback": "Found a workaround but it's annoying."
+  },
+  {
+    "bug_id": "NEW-BUG-101",
+    "title": "Analytics dashboard not loading charts",
+    "description": "The main analytics dashboard shows spinning loaders indefinitely. Console shows CORS errors from the API.",
+    "module_id": "ANALYTICS",
+    "module_name": "Analytics Module",
+    "affected_dependencies": [
+      "DATABASE"
+    ],
+    "reporter": "user15@external.com",
+    "created_date": "2026-02-13T08:02:17.487180",
+    "environment": "Staging",
+    "os": "Linux",
+    "affected_users_count": 4054,
+    "user_feedback": "Very frustrated, fix this now!"
+  },
+  {
+    "bug_id": "NEW-BUG-102",
+    "title": "Slow login performance",
+    "description": "The Authentication Service takes over 10 seconds to respond during peak hours.",
+    "module_id": "AUTH",
+    "module_name": "Authentication Service",
+    "affected_dependencies": [
+      "DATABASE",
+      "CACHE"
+    ],
+    "reporter": "user54@external.com",
+    "created_date": "2026-02-13T08:02:17.487195",
+    "environment": "Production",
+    "os": "Windows",
+    "affected_users_count": 3523,
+    "user_feedback": "Found a workaround but it's annoying."
+  },
+  {
+    "bug_id": "NEW-BUG-103",
+    "title": "Image upload failing in Chat",
+    "description": "When trying to upload a PNG or JPG in the user interface chat, it returns 'Error 413 Payload Too Large'.",
+    "module_id": "UI",
+    "module_name": "User Interface",
+    "affected_dependencies": [
+      "API"
+    ],
+    "reporter": "user45@external.com",
+    "created_date": "2026-02-13T08:02:17.487208",
+    "environment": "Production",
+    "os": "macOS",
+    "affected_users_count": 2876,
+    "user_feedback": "Just wanted to report this minor issue."
+  },
+  {
+    "bug_id": "NEW-BUG-104",
+    "title": "Duplicate notifications being sent",
+    "description": "Users are receiving 3-4 identical emails for every single notification triggered.",
+    "module_id": "NOTIFICATION",
+    "module_name": "Notification Service",
+    "affected_dependencies": [
+      "QUEUE",
+      "EMAIL"
+    ],
+    "reporter": "user75@external.com",
+    "created_date": "2026-02-13T08:02:17.487220",
+    "environment": "Development",
+    "os": "Windows",
+    "affected_users_count": 2260,
+    "user_feedback": "Found a workaround but it's annoying."
+  },
+  {
+    "bug_id": "NEW-BUG-105",
+    "title": "Search results not updating",
+    "description": "New items added to the database do not appear in search results for up to 2 hours.",
+    "module_id": "SEARCH",
+    "module_name": "Search Engine",
+    "affected_dependencies": [
+      "DATABASE",
+      "CACHE"
+    ],
+    "reporter": "user72@external.com",
+    "created_date": "2026-02-13T08:02:17.487231",
+    "environment": "Staging",
+    "os": "macOS",
+    "affected_users_count": 4153,
+    "user_feedback": "Very frustrated, fix this now!"
+  }
+]

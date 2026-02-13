@@ -1,0 +1,109 @@
+[
+  {
+    "id": "AUTH",
+    "name": "Authentication Service",
+    "dependencies": [
+      "DATABASE",
+      "CACHE"
+    ]
+  },
+  {
+    "id": "DATABASE",
+    "name": "Database Layer",
+    "dependencies": []
+  },
+  {
+    "id": "API",
+    "name": "REST API Gateway",
+    "dependencies": [
+      "AUTH",
+      "DATABASE"
+    ]
+  },
+  {
+    "id": "UI",
+    "name": "User Interface",
+    "dependencies": [
+      "API"
+    ]
+  },
+  {
+    "id": "PAYMENT",
+    "name": "Payment Processing",
+    "dependencies": [
+      "API",
+      "DATABASE",
+      "QUEUE"
+    ]
+  },
+  {
+    "id": "NOTIFICATION",
+    "name": "Notification Service",
+    "dependencies": [
+      "QUEUE",
+      "EMAIL"
+    ]
+  },
+  {
+    "id": "SEARCH",
+    "name": "Search Engine",
+    "dependencies": [
+      "DATABASE",
+      "CACHE"
+    ]
+  },
+  {
+    "id": "ANALYTICS",
+    "name": "Analytics Module",
+    "dependencies": [
+      "DATABASE"
+    ]
+  },
+  {
+    "id": "CACHE",
+    "name": "Caching Layer",
+    "dependencies": []
+  },
+  {
+    "id": "QUEUE",
+    "name": "Message Queue",
+    "dependencies": []
+  },
+  {
+    "id": "EMAIL",
+    "name": "Email Service",
+    "dependencies": []
+  },
+  {
+    "id": "FILE",
+    "name": "File Storage",
+    "dependencies": [
+      "DATABASE"
+    ]
+  },
+  {
+    "id": "REPORT",
+    "name": "Report Generator",
+    "dependencies": [
+      "DATABASE",
+      "ANALYTICS"
+    ]
+  },
+  {
+    "id": "ADMIN",
+    "name": "Admin Panel",
+    "dependencies": [
+      "AUTH",
+      "DATABASE",
+      "UI"
+    ]
+  },
+  {
+    "id": "MOBILE",
+    "name": "Mobile API",
+    "dependencies": [
+      "API",
+      "AUTH"
+    ]
+  }
+]
